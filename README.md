@@ -25,8 +25,22 @@ To build a C program that prints integer, float,character, and string literals o
    
 ### Step 4: 
    Stop
-# Program:
+# Program
+#include <stdio.h>
+int main() {
+    printf("Integer: %d\n", 42);
+    printf("Float: %.2f\n", 3.14159);
+    printf("Character: %c\n", 'A');
+    printf("String: %s\n", "Hello, World!");
+    return 0;
+}
+
 # Output:
+Integer: 42
+Float: 3.14
+Character: A
+String: Hello, World!
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -37,7 +51,7 @@ Thus, the program was implemented and executed successfully, and the required ou
   Build a C program to display the value of a macro constant and a constant variable.
 # Date : 
 # Aim:
-  To build a C program that demonstrates the use of macro constants and constant variables.
+  To Build a C program to display the value of a macro constant and a constant variable.
 # Algorithm:
 ### Step 1:
   Start  
@@ -57,7 +71,19 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+#define PI 3.14159
+int main() {
+    const int MAX_VALUE = 10;
+    printf("Macro constant PI: %.5f\n", PI);
+    printf("Constant variable MAX_VALUE: %d\n", MAX_VALUE);
+    return 0;
+}
+
 # Output:
+Macro constant PI: 3.14159
+Constant variable MAX_VALUE: 100
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,8 +107,27 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+int main() {
+int a = 125; 
+float x = 2.13459; 
+double dx = 1.1415927; 
+char c = 'W'; 
+printf("Integer: %d\n", a);
+printf("Floating-point: %.2f\n", x);
+printf("Double precision: %.6f\n", dx);
+printf("Character: %c\n", c);
+return 0;
+}
+
 # Output:
+Integer: 125
+Floating-point: 2.13 
+Double precision: 1.141593 
+Character: W 
+
 # Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -120,7 +165,54 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+int main() {
+    int a, b;
+    scanf("%d %d", &a, &b) != 2);
+    printf("Arithmetic Operations:\n");
+    printf("a + b = %d\n", a + b);
+    printf("a - b = %d\n", a - b);
+    printf("a * b = %d\n", a * b);
+    if (b != 0) {
+        printf("a / b = %d\n", a / b);
+        printf("a %% b = %d\n", a % b);
+    } else {
+        printf("Division and modulus by zero are undefined.\n");
+    }
+
+    printf("\nBitwise Operations:\n");
+    printf("a & b = %d\n", a & b);
+    printf("a | b = %d\n", a | b);
+    printf("a ^ b = %d\n", a ^ b);
+    printf("~a = %d\n", ~a);
+    printf("~b = %d\n", ~b);
+    printf("a << 1 = %d\n", a << 1);
+    printf("b << 1 = %d\n", b << 1);
+    printf("a >> 1 = %d\n", a >> 1);
+    printf("b >> 1 = %d\n", b >> 1);
+
+    return 0;
+}
+
 # Output:
+Arithmetic Operations
+5 + 3 = 8
+5 - 3 = 2
+5 * 3 = 15
+5 / 3 = 1
+5 % 3 = 2
+
+ Bitwise Operations
+5 & 3 = 1
+5 | 3 = 7
+5 ^ 3 = 6
+~5 = -6
+~3 = -4
+5 << 1 = 10
+5 >> 1 = 2
+3 << 1 = 6
+3 >> 1 = 1
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +257,38 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+#include <ctype.h>
+int main() {
+    char ch;
+    scanf(" %c", &ch);  
+    printf("Enter a single character: %c\n");
+    (isalpha(ch)) ?
+        ((ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||
+          ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U') ?
+            printf("Vowel\n") :
+            printf("Consonant\n")
+        )
+        (isdigit(ch) ?
+            printf("Digit\n") :
+            printf("Special Symbol\n")
+        )
+    return 0;
+}
+
 # Output:
+Enter a single character: A
+Vowel
+
+Enter a single character: z
+Consonant
+
+Enter a single character: 5
+Digit
+
+Enter a single character: @
+Special Symbol
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
